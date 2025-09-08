@@ -1,0 +1,14 @@
+<h1>Список товаров</h1>
+
+<table border="1">
+    <tr>
+        <th>Название</th>
+        <th>Цена</th>
+    </tr>
+    {% for product in products %}
+    <tr>
+        <td>{{ product.name }}</td>
+        <td>{{ product.price }}</td>
+    </tr>
+    {% endfor %}
+</table>

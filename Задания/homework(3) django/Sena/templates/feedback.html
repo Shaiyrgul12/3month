@@ -1,0 +1,16 @@
+<h1>Форма обратной связи</h1>
+
+<form method="post">
+    {% csrf_token %}
+    <label for="name">Имя:</label>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label for="feedback">Отзыв:</label>
+    <textarea id="feedback" name="feedback"></textarea><br><br>
+
+    <button type="submit">Отправить</button>
+</form>
+
+{% if message %}
+    <p>{{ message }}</p>
+{% endif %}
